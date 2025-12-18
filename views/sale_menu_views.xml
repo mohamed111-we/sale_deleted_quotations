@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+
+
+    <menuitem
+            id="menu_deleted_quotations"
+            name="Deleted Quotations"
+            parent="sale.sale_menu_root"
+            groups="sales_team.group_sale_manager"
+            sequence="60"
+    />
+
+    <menuitem id="menu_deleted_quotations_action"
+              name="Deleted Quotations"
+              parent="menu_deleted_quotations"
+              action="action_deleted_quotations"/>
+
+</odoo>
